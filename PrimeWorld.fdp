@@ -1308576,7 +1308576,7 @@
         </Cue>
     </CueRepository>
     <ExtLinkFactory>
-        <UID>50</UID>
+        <UID>51</UID>
     </ExtLinkFactory>
     <ExtLinkRepository>
         <ExtLink ID="5" StartSegmentID="2" EndSegmentID="2">
@@ -1308632,6 +1308632,16 @@
         <ExtLink ID="49" StartSegmentID="7" EndSegmentID="7">
             <Weight>0</Weight>
             <UseDefaultTransitionType>0</UseDefaultTransitionType>
+            <Condition/>
+            <TransitionType>
+                <end>1</end>
+                <bar>0</bar>
+                <beat>0</beat>
+            </TransitionType>
+        </ExtLink>
+        <ExtLink ID="50" StartSegmentID="25" EndSegmentID="18">
+            <Weight>0</Weight>
+            <UseDefaultTransitionType>1</UseDefaultTransitionType>
             <Condition/>
             <TransitionType>
                 <end>1</end>
